@@ -1,0 +1,9 @@
+{
+  "domain": "pureflow-card",
+  "name": "PureFlow Card",
+  "codeowners": ["@your-github-username"],
+  "version": "1.0.0",
+  "documentation": "https://github.com/Ndrinta/PureFlow-Card",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Ndrinta/PureFlow-Card/issues"
+}
